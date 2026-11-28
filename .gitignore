@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets (API keys OpenAI/Anthropic/LangSmith)
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.idea/
+.DS_Store
+Thumbs.db
