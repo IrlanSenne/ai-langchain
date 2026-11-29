@@ -21,7 +21,7 @@ Musk's political activities, views, and statements have made him a polarizing fi
     """
 
     summary_template = """
-    given the information {information} about a person I want you to create:
+    given the information {information} about a person I want you to investigate:
     1. A short summary
     2. two interesting facts about them
     """
