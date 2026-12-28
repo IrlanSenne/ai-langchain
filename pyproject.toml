@@ -1,7 +1,7 @@
 [project]
-name = "ai-course"
+name = "recon-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI recon agent built with LangChain and LangGraph"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -15,4 +15,25 @@ dependencies = [
     "langgraph>=1.2.24",
     "python-dotenv>=1.2.4",
     "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+recon = "recon_agent.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/recon_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 100
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
 ]
