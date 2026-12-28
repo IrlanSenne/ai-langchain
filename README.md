@@ -1,3 +1,3 @@
-# AI Course — LangChain & LangGraph
+# AI Security — LangChain and LangGraph
 
-Notas e projetos do meu curso de LangChain / LangGraph, na transição de Android Developer para AI Engineer / AI Agent Developer.
+A personal project exploring LangChain / LangGraph to build AI agents and tools for security work.
